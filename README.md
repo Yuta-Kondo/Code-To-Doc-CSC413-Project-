@@ -37,12 +37,24 @@ python evaluate.py
 
 Gets BLEU score on test set and generates some examples.
 
-## Results
-
 - BLEU: 0.23
 - Perplexity: 2.0
 
 Not perfect but reasonable for the model size.
+
+## Analysis
+
+Analysis can be performed by moving your trained `best_model.pt` into the `analytics` directory. Assuming the following organization:
+```
+project_root/
+    train.py
+    tokenizer.json
+    analytics/
+        best_model.pt
+        analytics.py
+```
+The analysis can be performed with `python analytics/analytics.py`, after installing all required libraries as detailed at the top of the `analytics.py` file.
+
 
 ## Files
 
