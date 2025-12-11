@@ -1,0 +1,19 @@
+# Core PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Hugging Face datasets
+datasets>=2.14.0
+
+# Tokenizers
+tokenizers>=0.13.0
+
+# Metrics
+torchmetrics>=1.0.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# Numerical computing
+numpy>=1.24.0
